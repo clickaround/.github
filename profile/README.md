@@ -34,4 +34,4 @@ In Claude Code:
 
 ### Contact
 
-[clickaround8@gmail.com](mailto:clickaround8@gmail.com) · [Bluesky](https://bsky.app/profile/clickaround.bsky.social)
+[clickaround8@gmail.com](mailto:clickaround8@gmail.com) · [Instagram](https://www.instagram.com/clickaroundlabs/) · [Threads](https://www.threads.com/@clickaroundlabs) · [X](https://x.com/clickaroundlabs) · [Bluesky](https://bsky.app/profile/clickaround.bsky.social)
