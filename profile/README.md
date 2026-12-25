@@ -1,4 +1,4 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img alt="ClickAround. Stay curious. Click around." src="banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="point-dark.png">
+  <img alt="ClickAround. Stay curious. Click around." src="point-light.png">
 </picture>
